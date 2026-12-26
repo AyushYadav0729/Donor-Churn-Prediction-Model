@@ -2,6 +2,9 @@
 
 A Machine Learning-based system that predicts donor churn risk using historical donation patterns and donor engagement data. The project focuses on identifying donors who are likely to stop contributing, helping organizations prioritize donor retention efforts.
 
+Ayush Yadav
+25BDS0214
+
 ## Project Overview
 
 Donor retention is an important challenge for non-profit organizations. Losing existing donors can affect long-term fundraising and organizational sustainability.
